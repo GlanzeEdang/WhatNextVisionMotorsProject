@@ -10,7 +10,7 @@ public class VehicleOrderTriggerHandler {
         }
     }
  
-    // ❌ Prevent placing an order if stock is zero
+    // Prevent placing an order if stock is zero
     private static void preventOrderIfOutOfStock(List<Vehicle_Order__c> orders) {
         Set<Id> vehicleIds = new Set<Id>();
         for (Vehicle_Order__c order : orders) {
@@ -33,7 +33,7 @@ public class VehicleOrderTriggerHandler {
         }
     }
  
-    // ✅ Decrease stock when an order is confirmed
+    // Decrease stock when an order is confirmed
     private static void updateStockOnOrderPlacement(List<Vehicle_Order__c> orders) {
         Set<Id> vehicleIds = new Set<Id>();
         for (Vehicle_Order__c order : orders) {
